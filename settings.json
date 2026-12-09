@@ -1,4 +1,5 @@
 {
+  "files.autoSave": "onWindowChange",
   "git.blame.editorDecoration.enabled": true,
   "workbench.editor.wrapTabs": false
 }
