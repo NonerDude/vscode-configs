@@ -9,6 +9,6 @@ My favorite VS Code settings and extensions.
 
 | Setting | Value | Why |
 | --- | --- | --- |
-| `files.autoSave` | `"onWindowChange"` | Save when VS Code loses focus (e.g. switching to the browser), so the dev server reloads and format-on-save still runs |
+| `files.autoSave` | `"onFocusChange"` | Save when the editor loses focus (switching files, panels, or apps), and format-on-save still runs |
 | `git.blame.editorDecoration.enabled` | `true` | Show inline git blame on the current line |
 | `workbench.editor.wrapTabs` | `false` | Keep editor tabs on a single row |
